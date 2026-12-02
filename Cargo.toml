@@ -1,0 +1,15 @@
+[package]
+name = "what_update"
+version = "0.1.0"
+edition = "2024"
+description = "Compare the internal files of two Android APK files"
+license = "MIT"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+sha2 = "0.10"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+
+[dev-dependencies]
+tempfile = "3"
